@@ -135,4 +135,5 @@ section { padding-block: 2.75rem; }
   .card { box-shadow: none; break-inside: avoid; }
 }
 
-.links.note { color: var(--muted); font-weight: 400; font-size: 0.9rem; }
+.card .note { font-size: 0.9rem; margin: 0.9rem 0 0; }
+.links { row-gap: 0.4rem; }
